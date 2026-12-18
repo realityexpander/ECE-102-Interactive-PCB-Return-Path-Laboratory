@@ -10,8 +10,7 @@ Link to live app: https://realityexpander.github.io/ECE-102-Interactive-PCB-Retu
 
 ## Run the laboratory
 
-- Proposed GitHub Pages URL: <https://realityexpander.github.io/ECE-102-Interactive-PCB-Return-Path-Laboratory/>
-- Proposed repository: <https://github.com/realityexpander/ECE-102-Interactive-PCB-Return-Path-Laboratory>
+- GitHub Pages URL: <https://realityexpander.github.io/ECE-102-Interactive-PCB-Return-Path-Laboratory/>
 
 These URLs assume the repository is created with the proposed name and GitHub Pages is enabled. The app is not deployed by this package.
 
@@ -27,7 +26,7 @@ Open `index.html` directly in a modern browser, or use a local static server. No
 - Explore the effects of trace-to-plane spacing, a plane slot, and an alternate return conductor.
 - Understand the influence of digital edge speed, impedance mismatch, and propagation delay.
 - Interpret relative EMI and coupling trends without confusing a teaching model with a full-wave field solver.
-- Link to conversation: https://chatgpt.com/share/6b24acfa-3068-83e8-add2-60b5c918a6ac
+- Link to conversation: https://chatgpt.com/share/6b24afa7-3954-83ea-9235-f7b367da48c3
 
 ## Three levels of exploration
 
