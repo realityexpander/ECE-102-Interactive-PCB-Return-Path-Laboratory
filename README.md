@@ -4,6 +4,10 @@
 
 An interactive, browser-based educational laboratory for exploring PCB signal return paths, distributed capacitance, reference-plane continuity, signal integrity, and electromagnetic interference. Built as a standalone single-page HTML app for ECE-102.
 
+<img width="857" alt="image" src="https://github.com/user-attachments/assets/ff40dc85-f252-45e5-b965-e021a6c3b48f" />
+
+Link to live app: 
+
 **Version:** v2 — December 17, 2026  
 **Author:** Chris Athanas
 
@@ -26,6 +30,7 @@ Open `index.html` directly in a modern browser, or use a local static server. No
 - Explore the effects of trace-to-plane spacing, a plane slot, and an alternate return conductor.
 - Understand the influence of digital edge speed, impedance mismatch, and propagation delay.
 - Interpret relative EMI and coupling trends without confusing a teaching model with a full-wave field solver.
+- Link to conversation: https://chatgpt.com/share/6b24acfa-3068-83e8-add2-60b5c918a6ac
 
 ## Three levels of exploration
 
