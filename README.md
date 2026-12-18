@@ -6,10 +6,7 @@ An interactive, browser-based educational laboratory for exploring PCB signal re
 
 <img width="857" alt="image" src="https://github.com/user-attachments/assets/ff40dc85-f252-45e5-b965-e021a6c3b48f" />
 
-Link to live app: 
-
-**Version:** v2 — December 17, 2026  
-**Author:** Chris Athanas
+Link to live app: https://realityexpander.github.io/ECE-102-Interactive-PCB-Return-Path-Laboratory/
 
 ## Run the laboratory
 
