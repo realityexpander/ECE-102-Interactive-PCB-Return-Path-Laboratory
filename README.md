@@ -49,7 +49,7 @@ Equations and guided experiments are accessible in separate expandable panels.
 
 | Control | Range / options |
 | --- | --- |
-| Frequency | Original: DC, 1 kHz, 100 kHz, 1 MHz, 10 MHz, 100 MHz; waveform: DC and extended logarithmic range up to 1 GHz |
+| Frequency | Original: DC, 1 kHz, 10 kHz, 100 kHz, 316 kHz, 1 MHz, 3.16 MHz, 10 MHz, 31.6 MHz, 100 MHz, 316 MHz, 1 GHz; waveform: DC and fine logarithmic adjustment up to 1 GHz |
 | Waveform | Square/digital, sine, triangle, repeating pseudo-random digital, DC |
 | Source amplitude | 0.1–12 V (open-circuit source voltage; sine/triangle are bipolar) |
 | Rise/fall time | 0.1–100 ns (digital; limited to 49% of the period to prevent overlapping edges) |
@@ -64,6 +64,7 @@ Equations and guided experiments are accessible in separate expandable panels.
 | Scope scale | Auto, 0.5, 2, 10, 100 ns/div |
 | Animation speed | Original: 0.2–3×; waveform: 0.1–5×, independent of physical signal frequency |
 | Overlays | Conduction current, electric field/displacement, magnetic field, propagation marker |
+
 
 **Run / Pause / Step / Reset:** all parameter controls update while paused; stepping advances the visualization. Original mode uses continuously moving reference arrows for all frequencies; waveform mode uses moving DC arrows and local signed current for AC/digital signals. The propagation marker is a repeating time-of-flight indicator, not an electron or an isolated waveform edge. The scope displays a moving time window. Use Enlarge for individual views. Light/dark mode and fullscreen are supported (fullscreen depends on the browser). The default palette uses blue and yellow with text labels, rather than red/green distinctions.
 
